@@ -1,13 +1,13 @@
 version: "3.8"
 
 services:
+
   web:
     build: .
     volumes:
       - static_volume:/app/staticfiles
+      - media_volume:/app/media
       - ./db.sqlite3:/app/db.sqlite3   
-    ports:
-      - "8000:8000"
     environment:
       - DEBUG=0
       - SECRET_KEY=unsafe-secret-for-dev
@@ -15,5 +15,19 @@ services:
       - DJANGO_ALLOWED_HOSTS=*
     tty: true
 
+  
+  nginx:
+    image: nginx:stable-alpine
+    container_name: personalblog-nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d
+      - static_volume:/usr/src/app/staticfiles
+      - media_volume:/usr/src/app/media
+    depends_on:
+      - web
+
 volumes:
   static_volume:
+  media_volume:
