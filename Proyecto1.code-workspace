@@ -1,0 +1,36 @@
+{
+  "folders": [
+	{
+		"name": "Proyecto1",
+		"path": ".."
+	},
+	{
+		"name": "apache-compose-configs-secrets",
+		"path": "../../../OneDrive/Escritorio/apache-compose-configs-secrets"
+	},
+	{
+		"name": "flask-cat-app",
+		"path": "../../../OneDrive/Escritorio/flask-cat-app"
+	},
+	{
+		"name": "DWEC_U04_A02_CPE_E_archivos",
+		"path": "../../../OneDrive/Escritorio/DWEC_U04_A02_CPE_E_archivos"
+	},
+	{
+		"path": "../../Proyecto_TFG"
+	},
+	{
+		"path": "../../../OneDrive/Escritorio/sportia"
+	},
+	{
+		"path": "../../../OneDrive/Escritorio/prueba_web"
+	},
+	{
+		"path": "../../../OneDrive/Escritorio/TFG_prueba"
+	},
+	{
+		"path": "../../../OneDrive/Escritorio/PracticaPy"
+	}
+],
+  "settings": {}
+}
